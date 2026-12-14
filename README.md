@@ -1,4 +1,4 @@
-# 家亮加油站（fuel-station-app）
+# 加油站（fuel-station-app）
 
 个人数字资产管理平台的 GitHub Pages 静态版（单文件应用 `index.html`）。
 
